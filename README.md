@@ -138,8 +138,8 @@
         <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
       </p>
       <p><b>Solução:</b> Aplicação individual em TypeScript que registra despesas e gera relatórios estruturados por categoria.</p>
-      <p><b>Qualidade:</b> Validação das regras de negócio e cálculos garantida por suíte de testes automatizados com Vitest.</p>
-      <br><br><br>
+      <p><b>Qualidade e método:</b> 28 testes automatizados com Vitest. Trabalho em modo especificação primeiro: eu escrevo os testes, a IA implementa uma função por vez e eu reviso antes de aceitar.</p>
+      <br><br>
       <p align="center">
         <a href="https://github.com/Sil3lipe/controle-gastos">
           <img src="https://img.shields.io/badge/▶_Ver_Repositório-181717?style=for-the-badge&logo=github" alt="Repo" />
@@ -187,6 +187,7 @@
 
 * <kbd>🛡️ Mentalidade de QA</kbd> — Experiência prática inspecionando linhas de montagem de notebooks e resolvendo problemas de TI, com atenção a detalhes que vão do hardware até o código.
 * <kbd>⚙️ Do Processo ao Código</kbd> — Hábito de analisar gargalos físicos e logísticos no dia a dia e traduzi-los em requisitos claros de software.
+* <kbd>🤖 Engenharia em Par com IA</kbd> — Escrevo a especificação e os testes primeiro, a IA implementa uma função por vez e eu reviso cada mudança antes de aceitar.
 * <kbd>🌎 Comunicação Global</kbd> — Inglês avançado, desenvolvido vivendo e trabalhando nos Estados Unidos.
 
 ---
@@ -237,9 +238,9 @@
   education: "ADS @ FATEC Indaiatuba",
   skills: [
     "Advanced English (US experience)",
-    "Hardware && Software QA"
+    "Hardware & Software QA"
   ],
-  focus: "Web Dev && Embedded IoT",
+  focus: "Web Dev & Embedded IoT",
   lookingFor: "IT / Software Dev Internship"
 };</code></pre>
     </td>
@@ -259,10 +260,10 @@
 <table align="center">
   <tr>
     <th>Area</th>
-    <th>Technologies && Tools</th>
+    <th>Technologies & Tools</th>
   </tr>
   <tr>
-    <td><b>💻 Languages && Web</b></td>
+    <td><b>💻 Languages & Web</b></td>
     <td>
       <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
       <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
@@ -273,7 +274,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>🔌 Embedded && IoT</b></td>
+    <td><b>🔌 Embedded & IoT</b></td>
     <td>
       <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
       <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
@@ -281,7 +282,7 @@
     </td>
   </tr>
   <tr>
-    <td><b>🛡️ Quality && DevTools</b></td>
+    <td><b>🛡️ Quality & DevTools</b></td>
     <td>
       <img src="https://img.shields.io/badge/Hardware_&_Software_QA-2EA44F?style=flat-square" />
       <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
@@ -334,8 +335,8 @@
         <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white"/>
       </p>
       <p><b>Solution:</b> Individual TypeScript application that tracks expenses and generates structured per-category reports.</p>
-      <p><b>Quality:</b> Business logic and calculations validated through an automated unit testing suite built with Vitest.</p>
-      <br><br><br>
+      <p><b>Quality and method:</b> 28 automated Vitest tests. Spec-first workflow: I write the tests, the AI implements one function at a time, and I review before accepting.</p>
+      <br><br>
       <p align="center">
         <a href="https://github.com/Sil3lipe/controle-gastos">
           <img src="https://img.shields.io/badge/▶_View_Repository-181717?style=for-the-badge&logo=github" alt="Repo" />
@@ -383,6 +384,7 @@
 
 * <kbd>🛡️ QA Mindset</kbd> — Hands-on experience inspecting notebook assembly lines and troubleshooting IT, with attention to detail from hardware up to application code.
 * <kbd>⚙️ Process-to-Code Translation</kbd> — A habit of analyzing physical and logistical bottlenecks and turning them into clear software requirements.
+* <kbd>🤖 AI-Paired Engineering</kbd> — I write the spec and tests first, let AI implement one function at a time, and review every change before accepting it.
 * <kbd>🌎 Global Communication</kbd> — Advanced English, built by living and working in the United States.
 
   <div align="center">
