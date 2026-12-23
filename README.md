@@ -146,6 +146,8 @@
 
 ---
 
+<a id="english"></a>
+
 ## 🌐 English `// player_two`
 
 Systems Analysis and Development student at Fatec Indaiatuba, seeking a **software development or QA internship**. Advanced English, with hands-on QA experience and projects in web development, shipment checking, BLE tracking, and test-driven software.
