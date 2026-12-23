@@ -10,7 +10,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/filipe-m-silva-522836253" target="_blank">
+<a href="https://www.linkedin.com/in/filipe-m-silva" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:filipereal222@gmail.com">
