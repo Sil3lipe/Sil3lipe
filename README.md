@@ -51,19 +51,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🎓 devdozero</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      </p>
-      <p><b>Plataforma de ensino web</b> com 45 aulas de HTML, CSS e JavaScript, flashcards, desafios e progresso sincronizado entre dispositivos.</p>
-      <p align="center">
-        <a href="https://devdozero-web-production.up.railway.app"><img src="https://img.shields.io/badge/▶_Acessar-2EA44F?style=for-the-badge" alt="Acessar plataforma" /></a>
-        <a href="https://github.com/Sil3lipe/devdozero"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3 align="center">📦 Conferência de Envios · Euroart</h3>
       <p align="center">
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -75,8 +62,34 @@
       <p><b>Minha parte:</b> front-end, back-end, modelagem e testes do banco (8 tabelas), testes funcionais e revisão via PRs.</p>
       <p align="center"><a href="https://github.com/Sil3lipe/ADS_EuroartPI2026"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a></p>
     </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🛒 API REST de Pedidos</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      </p>
+      <p>API REST para produtos, clientes e pedidos, organizada em arquitetura em camadas e com banco de dados relacional.</p>
+      <p><b>Destaques:</b> validação de dados com Zod, tratamento centralizado de erros e scripts para inicialização e testes das rotas.</p>
+      <p align="center"><a href="https://github.com/Sil3lipe/exemplo_api_2ads"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a></p>
+    </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎓 devdozero</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      </p>
+      <p><b>Plataforma de ensino web</b> com trilhas de HTML, CSS e JavaScript, playground ao vivo, desafios, flashcards e progresso na nuvem.</p>
+      <p><b>Minha participação:</b> idealização, desenvolvimento full-stack, interface responsiva, integração com banco e autenticação, além de testes e manutenção da plataforma.</p>
+      <p align="center">
+        <a href="https://devdozero-web-production.up.railway.app"><img src="https://img.shields.io/badge/▶_Acessar-2EA44F?style=for-the-badge" alt="Acessar plataforma" /></a>
+        <a href="https://github.com/Sil3lipe/devdozero"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a>
+      </p>
+    </td>
     <td width="50%" valign="top">
       <h3 align="center">📡 FINDIT · Localização por BLE</h3>
       <p align="center">
@@ -90,6 +103,8 @@
       <p><b>Minha parte:</b> firmware e documentação, em colaboração com dois colegas.</p>
       <p align="center"><a href="https://github.com/Sil3lipe/findit-rastreamento-esp32-ble"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">💸 Controle de Gastos</h3>
       <p align="center">
@@ -97,8 +112,8 @@
         <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
         <img src="https://img.shields.io/badge/TDD-2EA44F?style=flat-square" alt="TDD" />
       </p>
-      <p>Projeto individual desenvolvido com abordagem de testes primeiro.</p>
-      <p><b>Meu processo:</b> escrevi a especificação e os testes; a IA implementou função por função e revisei cada entrega.</p>
+      <p>Projeto individual desenvolvido com testes automatizados e tipagem rigorosa.</p>
+      <p><b>Meu processo:</b> escrevi os requisitos e os testes, usei IA para apoiar a implementação e o diagnóstico de falhas e revisei, ajustei e validei cada entrega antes da conclusão.</p>
       <p align="center"><a href="https://github.com/Sil3lipe/controle-gastos"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a></p>
     </td>
   </tr>
@@ -119,11 +134,11 @@
   </tr>
   <tr>
     <td><b>🌐 Web e dados</b></td>
-    <td>React · Node.js · Express · MySQL</td>
+    <td>React · Node.js · Express · MySQL · SQLite · Supabase</td>
   </tr>
   <tr>
     <td><b>🛡️ Qualidade</b></td>
-    <td>Vitest · TDD · Testes funcionais · QA de hardware e software</td>
+    <td>Vitest · TDD · Zod · Testes funcionais · QA de hardware e software</td>
   </tr>
   <tr>
     <td><b>🔌 Embarcados</b></td>
