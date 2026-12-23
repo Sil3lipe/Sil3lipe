@@ -71,8 +71,8 @@
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
       </p>
       <p>API REST para produtos, clientes e pedidos, organizada em arquitetura em camadas e com banco de dados relacional.</p>
-      <p><b>Destaques:</b> validação de dados com Zod, tratamento centralizado de erros e scripts para inicialização e testes das rotas.</p>
-      <p align="center"><a href="https://github.com/Sil3lipe/exemplo_api_2ads"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a></p>
+      <p><b>Destaques:</b> validação de dados com Zod, tratamento centralizado de erros, scripts para criação e carga do banco e requisições <code>.http</code> para testar as rotas manualmente.</p>
+      <p align="center"><a href="https://github.com/Sil3lipe/api-pedidos-typescript"><img src="https://img.shields.io/badge/Código-181717?style=for-the-badge&logo=github" alt="Código no GitHub" /></a></p>
     </td>
   </tr>
   <tr>
